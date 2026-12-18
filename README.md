@@ -50,6 +50,9 @@ Jalankan notebook secara berurutan sesuai alur pipeline berikut:
 3. **Pemodelan Decision Tree ([`Decision_Tree_Maternal_Risk.ipynb`](Decision_Tree_Maternal_Risk.ipynb))**  
    Memuat `Maternal_Risk_Clean.csv`, melatih model Decision Tree (scale-invariant), mengevaluasi performa data uji, dan menyimulasikan prediksi pasien baru.
 
+4. **Analisis Komparatif KNN vs Decision Tree ([`Comparison_Maternal_Risk.ipynb`](Comparison_Maternal_Risk.ipynb))**  
+   Membandingkan performa KNN dan Decision Tree secara *head-to-head* pada pembagian data uji yang sama (tabel metrik evaluasi, *side-by-side Confusion Matrix*, *overlay* kurva ROC, 5-Fold Stratified Cross-Validation, *Hyperparameter Tuning* dengan `GridSearchCV`, serta perbandingan simulasi prediksi pasien baru).
+
 *Dependencies:* `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`.
 
 ---
